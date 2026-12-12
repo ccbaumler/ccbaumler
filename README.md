@@ -73,7 +73,7 @@ My latest open-source contributions:
 </p>
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#1](https://github.com/ccbaumler/diskspace-checker/issues/1) in [ccbaumler/diskspace-checker](https://github.com/ccbaumler/diskspace-checker)
+1. 💪 Opened PR [#1](https://github.com/ctb/2026-explore-colton-sebastian/pull/1) in [ctb/2026-explore-colton-sebastian](https://github.com/ctb/2026-explore-colton-sebastian)
 2. 🗣 Commented on [#34](https://github.com/dib-lab/sourmash_plugin_pangenomics/issues/34#issuecomment-5169801184) in [dib-lab/sourmash_plugin_pangenomics](https://github.com/dib-lab/sourmash_plugin_pangenomics)
 3. 🗣 Commented on [#34](https://github.com/dib-lab/sourmash_plugin_pangenomics/issues/34#issuecomment-5169794245) in [dib-lab/sourmash_plugin_pangenomics](https://github.com/dib-lab/sourmash_plugin_pangenomics)
 4. 🗣 Commented on [#37](https://github.com/dib-lab/sourmash_plugin_pangenomics/pull/37#issuecomment-5150516537) in [dib-lab/sourmash_plugin_pangenomics](https://github.com/dib-lab/sourmash_plugin_pangenomics)
